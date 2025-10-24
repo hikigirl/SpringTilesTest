@@ -28,6 +28,14 @@
 - 맨 아래쪽 plugin 태그 -> maven plugin 내부
   - configuration 태그 내부 source, target 내부 11로 변경
 
+##### 의존성 추가
+- Apache Tiles -> `pom.xml`
+
+##### Tiles 세팅하기
+- `servlet-context.xml`
+  - 기존에 있던 ViewResolver 관련 태그를 주석 처리하고 추가 설정된 태그로 변경
+- `/WEB-INF/web.xml`
+  - tiles 세팅 XML 파일
 ---
 
 #### 파일, 패키지
@@ -42,17 +50,22 @@
 ##### src/main/webapp - View 관련
 - resources/css
   - `main.css`
+- WEB-INF
+  - `web.xml` : tiles 세팅 XML 파일
 - WEB-INF/views
   - `index.jsp`
-  - /member
+  - /member : 주업무 코드만이 존재하는 조각 페이지
     - `info.jsp`
     - `history.jsp`
     - `favorite.jsp`
-  - /admin
+  - /admin : 주업무 코드만이 존재하는 조각 페이지
     - `log.jsp`
     - `setting.jsp`
-  - /inc
+  - /inc : 조각 페이지
     - `main_menu.jsp`: 주메뉴(상단)
     - `member_menu.jsp`:보조메뉴(회원)
     - `admin_menu.jsp`: 보조메뉴(관리자)
     - `asset.jsp`
+  - /layout : 조각페이지 연결용 jsp 레이아웃 파일
+    - `member.jsp`
+    - `admin.jsp`

@@ -2,7 +2,7 @@
 <%@taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
 <!DOCTYPE html>
 <div class="main-menu">
-	<h1>No Tiles</h1>
+	<h1>Tiles</h1>
 	<div>
 		<a href="/tiles/index.do">Home</a>
 		<a href="/tiles/member/info.do">회원</a>
