@@ -33,7 +33,7 @@
 #### 파일, 패키지
 
 ##### src/main/java - 구현용
-- com.test.notiles(root)
+- com.test.tiles(root)
   - .controller
     - `MainController.java`
     - `MemberController.java`
